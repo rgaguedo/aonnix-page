@@ -7,8 +7,8 @@
 # --- Fin de las reglas fijas ---
 
 # Enlaces cortos de aonnix.com: /<ámbito>/<app> lleva a la tarjeta de la app con sus etiquetas utm.
-# Archivo generado por 06_MARKETING/redes/enlaces/generar.py desde catalogo.json, en la raíz del
-# workspace. No se edita a mano: se cambia el catálogo y se vuelve a generar.
+# Archivo generado por ~/Code/WorkSpace/AonnixMarketing/redes/enlaces/generar.py desde
+# catalogo.json. No se edita a mano: Aonnix Marketing cambia el catálogo y se vuelve a generar.
 # 302 y no 301: el navegador no guarda la redirección, así que el destino se puede cambiar después.
 
 # TikTok · Perfil de Aonnix
@@ -87,6 +87,13 @@
 /cofir/lonchera  /dev/?utm_source=correo&utm_medium=email&utm_campaign=firma&utm_content=lonchera#lonchera  302
 /cofir/patitas  /dev/?utm_source=correo&utm_medium=email&utm_campaign=firma&utm_content=patitas#patitas  302
 /cofir/chocala  /dev/?utm_source=correo&utm_medium=email&utm_campaign=firma&utm_content=chocala#chocala  302
+
+# Rekompila · Pie de rekompila.com
+/rkpie/aonnix  /?utm_source=rekompila&utm_medium=referral&utm_campaign=pie&utm_content=aonnix  302
+/rkpie/crecimiento  /dev/?utm_source=rekompila&utm_medium=referral&utm_campaign=pie&utm_content=crecimiento#crecimiento  302
+/rkpie/lonchera  /dev/?utm_source=rekompila&utm_medium=referral&utm_campaign=pie&utm_content=lonchera#lonchera  302
+/rkpie/patitas  /dev/?utm_source=rekompila&utm_medium=referral&utm_campaign=pie&utm_content=patitas#patitas  302
+/rkpie/chocala  /dev/?utm_source=rekompila&utm_medium=referral&utm_campaign=pie&utm_content=chocala#chocala  302
 
 # QR · Impreso
 /qrimp/aonnix  /?utm_source=qr&utm_medium=offline&utm_campaign=impreso&utm_content=aonnix  302
