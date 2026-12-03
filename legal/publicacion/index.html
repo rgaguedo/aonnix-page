@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Política de Privacidad de Aonnix Marketing — Aonnix</title>
+    <meta name="description" content="Cómo trata los datos Aonnix Marketing, la herramienta interna con la que Aonnix publica contenido de sus apps en sus propias cuentas de TikTok, Instagram, YouTube y Facebook.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex,follow">
+    <meta name="theme-color" content="#F5F5F3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0D0D0F" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://aonnix.com/legal/publicacion/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/favicons/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/legal-shared.css">
+</head>
+<body>
+    <header class="nav">
+        <div class="nav-inner">
+            <a class="brand" href="/">Aonnix</a>
+            <nav class="nav-links" aria-label="Navegación principal">
+                <a href="/legal/publicacion/" class="active" aria-current="page">Privacidad</a>
+                <a href="/legal/publicacion/condiciones/">Condiciones</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="shell">
+            <div class="hero">
+                <div class="eyebrow">Aonnix Marketing</div>
+                <h1>Política de Privacidad de Aonnix Marketing</h1>
+                <div class="meta">Última actualización · 3 de diciembre de 2026</div>
+            </div>
+
+            <section class="section intro with-margin-num">
+                <span class="num">01</span>
+                <h2>Alcance</h2>
+                <p>Esta política describe cómo trata los datos <strong>Aonnix Marketing</strong>, la herramienta interna con la que AONNIX E.I.R.L. publica contenido de sus propias aplicaciones en sus propias cuentas de redes sociales. Funciona dentro de intranet.aonnix.com y solo la usa el equipo de Aonnix. No es un servicio para el público ni para otras empresas.</p>
+                <p>No cubre las aplicaciones de Aonnix Dev ni la Cuenta Aonnix, que tienen sus propias políticas en <a href="/legal/privacy/">/legal/privacy/</a> y en la página de cada app.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">02</span>
+                <h2>Cuentas que conecta</h2>
+                <p>La herramienta se conecta solo a las cuentas de Aonnix:</p>
+                <ul>
+                    <li>TikTok: @aonnix.official</li>
+                    <li>Instagram: @aonnix.official</li>
+                    <li>YouTube: @aonnix.official</li>
+                    <li>Facebook: la página «Aonnix»</li>
+                </ul>
+                <p>No conecta, no lee y no guarda datos de cuentas de otras personas.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">03</span>
+                <h2>Permisos que pide</h2>
+                <p>Solo los necesarios para publicar:</p>
+                <ul>
+                    <li>TikTok: <code>user.info.basic</code>, que Login Kit exige para identificar la cuenta conectada, <code>video.upload</code> y <code>video.publish</code>.</li>
+                    <li>YouTube (Google): <code>youtube.upload</code>.</li>
+                    <li>Meta: <code>instagram_basic</code>, <code>instagram_content_publish</code>, <code>pages_show_list</code>, <code>pages_read_engagement</code> y <code>pages_manage_posts</code>.</li>
+                </ul>
+                <p>La herramienta no lee métricas, comentarios, mensajes ni seguidores.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">04</span>
+                <h2>Datos que guarda</h2>
+                <ul>
+                    <li><strong>Credenciales de cada red:</strong> el token de acceso y el de renovación que entrega cada red al autorizar la conexión. Se guardan cifrados en AWS Secrets Manager (región us-east-1). No pasan por el navegador ni se guardan en el código.</li>
+                    <li><strong>Paquetes de publicación:</strong> los videos, imágenes y textos que el equipo importa para revisar y publicar, en Amazon S3 (us-east-1), con acceso privado. Son contenido de Aonnix, no datos de usuarios.</li>
+                    <li><strong>Historial de publicaciones:</strong> por cada publicación, la red, la fecha, el enlace público y el correo de la persona del equipo que aprobó el lote. Se guarda en Amazon DynamoDB.</li>
+                </ul>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">05</span>
+                <h2>Para qué se usan</h2>
+                <p>Solo para publicar en las cuentas de Aonnix el contenido que el equipo aprueba, y para llevar el historial de lo publicado. Lo que se publica son videos, imágenes y textos de las aplicaciones de Aonnix, y nada sale sin la aprobación del equipo, lote por lote.</p>
+                <p>Los datos no se venden, no se usan para publicidad y no se comparten con terceros, salvo con la red en la que se publica.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">06</span>
+                <h2>Datos de Google</h2>
+                <p>El uso y la transferencia de la información recibida de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado. Los datos recibidos de Google se limitan a la identidad del canal conectado y al identificador y el enlace de cada video subido. Se usan solo para subir videos a la cuenta de Aonnix y llevar el historial, no se transfieren a terceros y no se envían a modelos de inteligencia artificial ni se usan para entrenarlos.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">07</span>
+                <h2>Conservación y revocación</h2>
+                <ul>
+                    <li>TikTok: el token de acceso dura 24 horas y el de renovación, 365 días.</li>
+                    <li>Google: el token de renovación no vence mientras no se revoque.</li>
+                    <li>Meta: se usa un token de página de larga duración.</li>
+                </ul>
+                <p>El acceso se revoca en cualquier momento desde cada red (TikTok: Configuración y privacidad › Seguridad; Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; Meta: Configuración comercial › Integraciones) o borrando la credencial guardada. Al revocarlo se detiene la publicación por API en esa red; lo ya publicado no cambia.</p>
+                <p>El historial se conserva mientras exista la herramienta. Los paquetes se conservan mientras el equipo los necesite; por ahora no tienen un plazo fijo.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">08</span>
+                <h2>Cambios</h2>
+                <p>Si cambian las cuentas, los permisos o los datos que se guardan, se actualiza esta página y su fecha.</p>
+            </section>
+
+            <section class="section with-margin-num">
+                <span class="num">09</span>
+                <h2>Responsable y contacto</h2>
+                <p>El responsable es <strong>AONNIX E.I.R.L.</strong>, entidad legal constituida en el Perú (RUC 20615881768), con sede en Lima. Para consultas sobre esta política, escribe a <a href="mailto:admin@aonnix.com">admin@aonnix.com</a>.</p>
+            </section>
+
+            <div class="divider" aria-hidden="true">
+                <span class="glyph"></span>
+            </div>
+        </div>
+
+        <footer class="page-footer">
+            <a href="/" class="back-link">Volver a Aonnix</a>
+            <nav class="cross-links" aria-label="Documentos relacionados">
+                <a href="/legal/publicacion/">Privacidad de Aonnix Marketing</a>
+                <a href="/legal/publicacion/condiciones/">Condiciones de Aonnix Marketing</a>
+                <a href="/legal/cookies/">Cookies</a>
+            </nav>
+            <p class="copy">&copy; <span id="year">2026</span> AONNIX E.I.R.L. Todos los derechos reservados.</p>
+        </footer>
+    </main>
+
+    <script src="/assets/js/anio.js" defer></script>
+    <script src="/assets/js/cookies.js" defer></script>
+</body>
+</html>
